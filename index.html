@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador PokéAPI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Pokédex · PokéAPI</h1>
+    <p class="subtitulo">Busque um Pokémon pelo nome para ver imagem, tipos e altura.</p>
+
+    <form id="formulario-busca" class="caixa-busca" novalidate>
+      <div class="campo-wrapper">
+        <label for="campo-pokemon" class="oculto-visual">Nome do Pokémon</label>
+        <input
+          type="text"
+          id="campo-pokemon"
+          placeholder="Ex.: pikachu, charmander, lucario"
+          autocomplete="off"
+        />
+        <ul id="lista-sugestoes" class="sugestoes escondido"></ul>
+      </div>
+      <button type="submit" id="botao-buscar">Buscar</button>
+    </form>
+
+    <p id="mensagem-status" class="status"></p>
+
+    <section id="cartao-resultado" class="cartao escondido">
+      <p id="numero-pokemon" class="numero-dex"></p>
+      <h2 id="nome-pokemon"></h2>
+      <img id="imagem-pokemon" src="" alt="" />
+
+      <div class="botoes-extras">
+        <button type="button" id="botao-shiny" class="botao-acao botao-shiny">
+          Ver Shiny
+        </button>
+        <button type="button" id="botao-som" class="botao-acao botao-som">
+          Ouvir som
+        </button>
+      </div>
+
+      <div class="linha-info">
+        <span>Tipo(s):</span>
+        <ul id="tipos-pokemon" class="lista-tipos"></ul>
+      </div>
+      <div class="linha-info">
+        <span>Altura:</span>
+        <strong id="altura-pokemon"></strong>
+      </div>
+
+      <div id="caixa-evolucoes" class="caixa-evolucoes escondido">
+        <p class="titulo-evolucoes">Evoluções, formas, Megas e G-Max:</p>
+        <div id="lista-evolucoes" class="lista-evolucoes"></div>
+      </div>
+
+      <button type="button" id="botao-pokedex" class="botao-pokedex">
+        Ver descrição da Pokédex
+      </button>
+      <p id="descricao-pokedex" class="texto-pokedex escondido"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

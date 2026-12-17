@@ -1,0 +1,281 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: url("MsZ153.webp") center / cover no-repeat fixed;
+  color: darkslategray;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  background-color: white;
+  border: 1px solid silver;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: dimgray;
+  margin-bottom: 18px;
+}
+
+.oculto-visual,
+.escondido {
+  display: none;
+}
+
+.caixa-busca {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.campo-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+#campo-pokemon {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.sugestoes {
+  position: absolute;
+  top: 42px;
+  inset-inline: 0;
+  list-style: none;
+  background-color: white;
+  border: 1px solid silver;
+  border-radius: 6px;
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.item-sugestao {
+  padding: 8px 12px;
+  font-size: 14px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.item-sugestao:hover,
+.botao-forma:hover {
+  background-color: gainsboro;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#botao-buscar {
+  padding: 10px 16px;
+  font-size: 15px;
+  background-color: firebrick;
+  color: white;
+}
+
+#botao-buscar:hover {
+  background-color: darkred;
+}
+
+.status {
+  margin-top: 12px;
+  min-height: 20px;
+  font-size: 14px;
+  color: firebrick;
+}
+
+.cartao {
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  background-color: whitesmoke;
+  text-align: center;
+}
+
+.numero-dex,
+.titulo-evolucoes {
+  font-size: 13px;
+  color: dimgray;
+}
+
+.numero-dex {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+#nome-pokemon {
+  text-transform: capitalize;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#imagem-pokemon {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.botoes-extras,
+.lista-evolucoes {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.botoes-extras {
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.botao-acao {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.botao-shiny {
+  background-color: gold;
+  color: black;
+}
+
+.botao-shiny:hover {
+  background-color: orange;
+}
+
+.botao-som {
+  background-color: seagreen;
+  color: white;
+}
+
+.botao-som:hover {
+  background-color: darkgreen;
+}
+
+.linha-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.lista-tipos {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+}
+
+.etiqueta-tipo {
+  background-color: lavender;
+  color: navy;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+
+.caixa-evolucoes {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid lightgray;
+}
+
+.titulo-evolucoes {
+  margin-bottom: 8px;
+}
+
+.botao-forma {
+  padding: 6px 12px;
+  font-size: 13px;
+  text-transform: capitalize;
+  background-color: white;
+  color: darkslategray;
+  border: 1px solid gray;
+  font-weight: normal;
+}
+
+.forma-alternativa {
+  background-color: honeydew;
+  color: darkgreen;
+  border-color: darkseagreen;
+  font-weight: bold;
+}
+
+.forma-alternativa:hover {
+  background-color: palegreen;
+}
+
+.forma-mega {
+  background-color: lavender;
+  color: midnightblue;
+  border-color: slateblue;
+  font-weight: bold;
+}
+
+.forma-mega:hover {
+  background-color: lightsteelblue;
+}
+
+.forma-gmax {
+  background-color: mistyrose;
+  color: firebrick;
+  border-color: indianred;
+  font-weight: bold;
+}
+
+.forma-gmax:hover {
+  background-color: lightpink;
+}
+
+.botao-pokedex {
+  margin-top: 14px;
+  padding: 8px 14px;
+  font-size: 14px;
+  background-color: steelblue;
+  color: white;
+}
+
+.botao-pokedex:hover {
+  background-color: midnightblue;
+}
+
+.texto-pokedex {
+  margin-top: 12px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+}
