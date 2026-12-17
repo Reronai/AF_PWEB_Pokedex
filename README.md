@@ -9,3 +9,6 @@
 * Reprodução do som oficial do Pokémon (`cries`).
 * Botões dinâmicos para evoluções, formas alternativas, Mega Evoluções e formas Gigantamax (G-Max) quando disponíveis.
 * Exibição/ocultação da descrição da Pokédex carregada sob demanda.
+
+
+*link para o video https://drive.google.com/file/d/1A0p4kRen_bLLBs_wOIHHjj99NCo8A_ND/view?usp=drive_link
