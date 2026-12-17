@@ -4,9 +4,8 @@
 ## Funcionalidades
 
 * Sugestões automáticas de nomes de Pokémon ao digitar no campo de busca.
-* Validação de entrada vazia e exibição de mensagens de status e erro.
 * Exibição do número na National Dex, nome, imagem, tipos e altura em metros.
 * Alternância entre versão normal e versão **Shiny**.
 * Reprodução do som oficial do Pokémon (`cries`).
-* Botões dinâmicos para evoluções, formas alternativas, **Mega Evoluções** e formas **Gigantamax (G-Max)** quando disponíveis.
+* Botões dinâmicos para evoluções, formas alternativas, Mega Evoluções e formas Gigantamax (G-Max) quando disponíveis.
 * Exibição/ocultação da descrição da Pokédex carregada sob demanda.
